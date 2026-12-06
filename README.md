@@ -103,7 +103,7 @@ Expected graduation: October 2027
 
 <p align="center">
   <img
-    src="./profile/stats.svg?v=1796469374"
+    src="./profile/stats.svg?v=1796554883"
     alt="GitHub statistics"
   >
 </p>
